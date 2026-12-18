@@ -1,0 +1,11 @@
+aws_region          = "eu-west-1"
+builder_key_name    = "NOM_DE_TA_PAIRE_DE_CLES_EC2"
+builder_ssh_cidr    = "203.0.113.10/32" # Exemple fictif : remplacer par ton IP/32
+builder_instance_type = "t3.small"
+app_instance_type     = "t3.micro"
+db_instance_class     = "db.t3.small"
+
+enable_database = false
+enable_ami      = false
+enable_runtime  = false
+# Ne pas mettre de mot de passe ici : TF_VAR_db_master_password dans le terminal Bash Ubuntu.
